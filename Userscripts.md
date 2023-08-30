@@ -18,6 +18,8 @@ Below are the default controls for the Xbox 360 controller, translated to Sky re
 ## Mobile Gamepad
 > [sky-remote-mobile.user.js](https://github.com/STB-Gaming/userscripts/raw/master/sky-remote-mobile.user.js)
 
+> Recommended for touchscreens
+
 A userscript that adds a virtual Sky Gamepad button layout to mobile browsers, with touch support for mobile devices
 ![](screenshots/mobile-gamepad.png)
 

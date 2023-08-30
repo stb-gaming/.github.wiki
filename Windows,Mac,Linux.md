@@ -23,21 +23,21 @@ Click This button
 
 
 Click This button
-![](images/add-to-firefox.png)
+![](images/pc/add-to-firefox.png)
 
 ## Safari
 * [Userscripts](https://apps.apple.com/app/userscripts/id1463298887) **Recommended**   - [continue](#userscripts)
 * [Tampermonkey](https://apps.apple.com/us/app/tampermonkey/id1482490089) - [legacy](https://safari-extensions.apple.com/details/?id=net.tampermonkey.safari-G3XV72R5TC) - This is paid for some reason, probably apple tax or something. - [continue](#tampermonkey)
 
 > TODO: add screenshot of add to safari button
-![](images/add-to-safari.png)
+![](images/pc/add-to-safari.png)
 
 ## Microsoft Edge
 * [Tampermonkey](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd) - [continue](#tampermonkey)
 * [Violentmonkey](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao) - [continue](#violentmonkey)
 
 Click This button
-![](images/add-to-edge.png)
+![](images/pc/add-to-edge.png)
 
 ## Opera
 * [Tampermonkey](https://addons.opera.com/extensions/details/tampermonkey-beta/) - [continue](#tampermonkey)
@@ -45,50 +45,51 @@ Click This button
 
 
 > TODO: add screenshot of add to opera buttonn
-![](images/add-to-opera.png)
+![](images/pc/add-to-opera.png)
 
 # Tampermonkey
 
-## 1. Enable Instant Injection
+## 1. Set Injection Mode
 1. Open dashboard
 
-![](images/tampermonkey-dashboard-chrome.png)
+![](images/pc/tampermonkey-dashboard-chrome.png)
 
 2. Open settings
 
-![](images/tampermonkey-settings.png)
+![](images/pc/tampermonkey-settings.png)
 
 2.  Set config mode to advanced
 
-![](images/tampermonkey-advanced.png)
+![](images/pc/tampermonkey-advanced.png)
 
-3. Scroll down to Experimental and set inject mode to "Instant"
+3. Scroll down to Experimental and set inject mode to "Normal"
 
-![](images/tampermonkey-experimental.png)
+![](images/pc/tampermonkey-experimental.png)
 
 
 ## 2. Install Userscript
 When you pick a userscript to install here is where the install button is.
-![](images/tampermonkey-install.png)
+![](images/pc/tampermonkey-install.png)
 
-[continue](userscripts)
+[continue](userscripts) or go to `stb-gaming.github.io/userscripts`
 
 
 # Violentmonkey
 ## Install Userscript
 When you pick a userscript to install here is where the install button is.
-![](images/violentmonkey-install.png)
+![](images/pc/violentmonkey-install.png)
 
-[continue](userscripts)
+[continue](userscripts) or go to `stb-gaming.github.io/userscripts`
 
 
 #  Greasemonkey
 ## Install Userscript
 When you pick a userscript to install here is where the install button is.
-![](images/greasemonkey-install.png)
+![](images/pc/greasemonkey-install.png)
 
-[continue](userscripts)
+[continue](userscripts) or go to `stb-gaming.github.io/userscripts`
 
 
 # Userscripts
 > TODO - How to use MacOS Userscripts
+[continue](userscripts) or go to `stb-gaming.github.io/userscripts`
