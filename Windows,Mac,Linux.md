@@ -10,38 +10,38 @@ If you have internet explorer then this step is important,
 # 2. Install Userscript Manager
 ## Chrome (Brave, Vivaldi)
 > If you have Ungoogled Chromium I'd recommend getting [chromium-webstore](https://github.com/NeverDecaf/chromium-web-store)
- * [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)
- * [Violentmonkey](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)
+ * [Tampermonkey](https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo)   - [continue](#tampermonkey)
+ * [Violentmonkey](https://chrome.google.com/webstore/detail/violent-monkey/jinjaccalgkegednnccohejagnlnfdag)  - [continue](#violentmonkey)
 
 Click This button
 ![](images/add-to-chrome.png)
 
 ## Firefox:
-* [Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/)
-* [Violentmonkey](https://addons.mozilla.org/firefox/addon/violentmonkey/)
-* ~~[Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/)~~ - Not recom
+* [Tampermonkey](https://addons.mozilla.org/firefox/addon/tampermonkey/) - [continue](#tampermonkey)
+* [Violentmonkey](https://addons.mozilla.org/firefox/addon/violentmonkey/)  - [continue](#violentmonkey)
+* ~~[Greasemonkey](https://addons.mozilla.org/firefox/addon/greasemonkey/)~~ - Not recomended   - [continue](#greasemonkey)
 
 
 Click This button
 ![](images/add-to-firefox.png)
 
 ## Safari
-* [Userscripts](https://apps.apple.com/app/userscripts/id1463298887) **Recommended**
-* [Tampermonkey](https://apps.apple.com/us/app/tampermonkey/id1482490089) - [legacy](https://safari-extensions.apple.com/details/?id=net.tampermonkey.safari-G3XV72R5TC) - This is paid for some reason, probably apple tax or something.
+* [Userscripts](https://apps.apple.com/app/userscripts/id1463298887) **Recommended**   - [continue](#userscripts)
+* [Tampermonkey](https://apps.apple.com/us/app/tampermonkey/id1482490089) - [legacy](https://safari-extensions.apple.com/details/?id=net.tampermonkey.safari-G3XV72R5TC) - This is paid for some reason, probably apple tax or something. - [continue](#tampermonkey)
 
 > TODO: add screenshot of add to safari button
 ![](images/add-to-safari.png)
 
 ## Microsoft Edge
-* [Tampermonkey](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd)
-* [Violentmonkey](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao)
+* [Tampermonkey](https://microsoftedge.microsoft.com/addons/detail/tampermonkey/iikmkjmpaadaobahmlepeloendndfphd) - [continue](#tampermonkey)
+* [Violentmonkey](https://microsoftedge.microsoft.com/addons/detail/violentmonkey/eeagobfjdenkkddmbclomhiblgggliao) - [continue](#violentmonkey)
 
 Click This button
 ![](images/add-to-edge.png)
 
 ## Opera
-* [Tampermonkey](https://addons.opera.com/extensions/details/tampermonkey-beta/)
-* Violentmonkey - Use the chrome version
+* [Tampermonkey](https://addons.opera.com/extensions/details/tampermonkey-beta/) - [continue](#tampermonkey)
+* Violentmonkey - Use the chrome version  - [continue](#violentmonkey)
 
 
 > TODO: add screenshot of add to opera buttonn
@@ -71,11 +71,15 @@ Click This button
 When you pick a userscript to install here is where the install button is.
 ![](images/tampermonkey-install.png)
 
+[continue](userscripts)
+
 
 # Violentmonkey
 ## Install Userscript
 When you pick a userscript to install here is where the install button is.
 ![](images/violentmonkey-install.png)
+
+[continue](userscripts)
 
 
 #  Greasemonkey
@@ -83,7 +87,8 @@ When you pick a userscript to install here is where the install button is.
 When you pick a userscript to install here is where the install button is.
 ![](images/greasemonkey-install.png)
 
+[continue](userscripts)
+
 
 # Userscripts
-
-# 4. Play Games
+> TODO - How to use MacOS Userscripts
