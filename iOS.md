@@ -1,4 +1,6 @@
 > This is the install process but non of the userscripts have be confirmed to work yet
+> all it does it say "Exception throwsn, see JavaScript console"
+> If anyone gets any developments on this, please do let me know
 
 # 1. Install 'Userscripts'
 
