@@ -1,11 +1,11 @@
 # 1. Install Browser
 If you have internet explorer then this step is important,
-* [Firefox](https://www.mozilla.org/en-GB/firefox/), [LibreWolf](https://librewolf.net/)
-* [Brave](https://brave.com/)
-* [Safari](https://www.apple.com/uk/safari/)
-* [Edge](https://www.microsoft.com/en-us/edge)
-* [Opera](https://www.opera.com/)
-* [Chrome](https://www.google.com/intl/en_uk/chrome/)
+* [Firefox](https://www.mozilla.org/en-GB/firefox/), [LibreWolf](https://librewolf.net/) - [continue](#firefox)
+* [Brave](https://brave.com/) - [continue](#chrome-brave-vivaldi)
+* [Safari](https://www.apple.com/uk/safari/) - [continue](#safari)
+* [Edge](https://www.microsoft.com/en-us/edge) - [continue](#microsoft-edge)
+* [Opera](https://www.opera.com/) - [continue](#opera)
+* [Chrome](https://www.google.com/intl/en_uk/chrome/) - [continue](#chrome-brave-vivaldi)
 
 # 2. Install Userscript Manager
 ## Chrome (Brave, Vivaldi)
