@@ -4,6 +4,7 @@
 # Install Firefox
 In the playstore search for "Firefox"
 
+<img src="images/android/play-search.jpg" width="200px">
 ![](images/android/play-search.jpg)
 press on firefox
 ![](images/android/play-firefox.jpg)
