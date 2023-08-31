@@ -1,5 +1,7 @@
 > If your phone has a layout that looks different, and you still understamd what to do, please send me screenshots of the same screenshots so i can put them with the ones here for more clarifycation for people
 
+> any problems you have create a [New Issue](https://github.com/stb-gaming/.github/issues/new) or send a message on [discord](https://discord.gg/qSB8nYDfBt)
+
 
 # Install Firefox
 In the playstore search for "Firefox"

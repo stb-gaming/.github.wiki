@@ -2,6 +2,8 @@
 > all it does it say "Exception throwsn, see JavaScript console"
 > If anyone gets any developments on this, please do let me know
 
+> any problems you have create a [New Issue](https://github.com/stb-gaming/.github/issues/new) or send a message on [discord](https://discord.gg/qSB8nYDfBt)
+
 # 1. Install 'Userscripts'
 
 <img src="images/ios/appstore-search.png" width="200px">
