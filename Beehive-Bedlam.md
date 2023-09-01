@@ -12,3 +12,4 @@ Flower mappings:
 ```
 
 Each row in a level has 8 flowers
+Maximum amount of flowers in a playable level is approximately 8 rows x 11 columns = **88 flowers**
