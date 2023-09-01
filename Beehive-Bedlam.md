@@ -5,9 +5,7 @@
 Level URL: https://beehive-bedlam.com/assets/levels/level_n.json  
     - let *n* be the level number
 
-Levels are formatted as a JSON array of length 119 containing numbers -1 to 5, each representing a flower on the grid.
-
-Flower mappings:
+Levels are formatted as a JSON array of length 119 containing numbers -1 to 5, each representing a flower on the grid. The following is a map from the flower's internal (JSON) number to the colour of the flower on the grid:
 ```
 -1: empty
 0: white
