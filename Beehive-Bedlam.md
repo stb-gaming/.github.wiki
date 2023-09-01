@@ -5,7 +5,7 @@
 Level URL: https://beehive-bedlam.com/assets/levels/level_n.json  
     - let *n* be the level number
 
-Levels are formatted as a JSON array containing numbers -1 to 6, each representing a flower on the grid.
+Levels are formatted as a JSON array containing numbers -1 to 5, each representing a flower on the grid.
 
 Flower mappings:
 ```
