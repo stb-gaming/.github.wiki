@@ -19,4 +19,4 @@ Flower mappings:
 ```
 
 * Each row in a level has 8 flowers (every 8 elements in the JSON array is a row in the game level)
-* Maximum amount of filled rows in a playable level is 119 (length of json array) DIV 8 (row length) = 14
+* Maximum amount of filled rows in a level is 119 (length of json array) DIV 8 (row length) = 14
