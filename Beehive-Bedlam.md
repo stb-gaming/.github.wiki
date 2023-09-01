@@ -2,7 +2,7 @@
 
 ## Levels
 
-Level URL: https://beehive-bedlam.com/assets/levels/level_n.json
+Level URL: https://beehive-bedlam.com/assets/levels/level_n.json  
     - let *n* be the level number
 
 Flower mappings:
