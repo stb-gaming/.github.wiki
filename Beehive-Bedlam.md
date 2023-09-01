@@ -17,4 +17,4 @@ Levels are formatted as a JSON array of length 119 containing numbers -1 to 5, e
 ```
 
 * Each row in a level has 8 flowers (every 8 elements in the JSON array is a row in the game level)
-* Maximum amount of filled rows in a level is 119 (length of json array) DIV 8 (row length) = 14
+* Maximum amount of filled rows in a level is 119 (length of json array) DIV 8 (row length) = **14 rows**
