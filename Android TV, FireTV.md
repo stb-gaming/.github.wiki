@@ -45,16 +45,17 @@ now open "Xplore", then press Internal storage, go to downloads and press on f d
 and then confirm the installation, ( you may have to press down and left until you see a select box on the words)
 
 # 3. Install FFUpdator
-Open f droid (if its not on the home screen check the [troubleshooting](#)), wait for the repositories to update and the icons to load in.
+Open f droid (if its not on the home screen check the [troubleshooting](#if-you-install-something-and-you-cannot-see-it-on-the-homepage)), wait for the repositories to update and the icons to load in.
 once it has loaded in, press down  over and over until you get to the nav bar, and then press right until you get to the search button.
 Press the search (you may then have to press the right button to enter the search box) and search for "[FFUpdator](https://f-droid.org/en/packages/de.marmaro.krt.ffupdater/)"
 Once you find it, press on it and then press the arrow keys until you think you are on the install button and press it.
 
 # 4. Install Firefox
+Open FFUpdator, try and find your way to the '+' button, press that, and then try and find your way to 'Firefox for android' and press the '(+)' button on the right o it to install it
 
 
 # (Optional) Install Userscripts
-Continue [here](Android#enable-tampermonkey
+Continue [here](Android#enable-tampermonkey)
 
 
 # Troubleshooting
