@@ -20,7 +20,7 @@
 * [Fire TV](https://www.amazon.com/Lonely-Cat-Games-X-plore-Manager/dp/B00LLG7AR8)
 
 
-## Send to TV
+## Send to TV (optional)
 ### TV
 * [Android TV](https://play.google.com/store/apps/details?id=com.yablio.sendfilestotv&pcampaignid=MKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1)
 * [FireTV](https://www.amazon.com/s?k=sendfilestotv&ref=nb_sb_noss)
