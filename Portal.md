@@ -1,3 +1,5 @@
+> any problems you have create a [New Issue](https://github.com/stb-gaming/.github/issues/new) or send a message on [discord](https://discord.gg/qSB8nYDfBt)
+
 # Easy Way
 1. go to [https://stb-gaming.github.io/high-scores/games/](https://stb-gaming.github.io/high-scores/games/) pick a game
 2. press "Play"

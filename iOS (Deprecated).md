@@ -1,8 +1,4 @@
-Do not use this, please use the portal noe
-
-
-
-
+Do not use this, please use the [Portal](portal) now
 
 
 ----------------------------------------------------------------------------------------

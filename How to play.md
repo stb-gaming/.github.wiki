@@ -1,3 +1,5 @@
+> any problems you have create a [New Issue](https://github.com/stb-gaming/.github/issues/new) or send a message on [discord](https://discord.gg/qSB8nYDfBt)
+
 # All Devices
 * [Portal](portal)
 # PC
