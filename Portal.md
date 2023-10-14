@@ -7,7 +7,9 @@
 2. click on a game
 ## 2 change url to tyhe portal
 in the address bar chnage `denki.co.uk` to `stb-gaming.github.io`
-<img src="images/portal/address-1.png" width="200px">
-<img src="images/portal/address-2.png" width="200px">
+
+![](images/portal/address-1.png")
+
+![](images/portal/address-2.png)
 
 
