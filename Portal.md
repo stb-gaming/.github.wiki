@@ -6,9 +6,9 @@
 1. go here [List of playable Sky Gamestar games](https://sky-gamestar.fandom.com/wiki/List_of_playable_Sky_Gamestar_games)
 2. click on a game
 ## 2 change url to tyhe portal
-in the address bar chnage `denki.co.uk` to `stb-gaming.github.io`
+in the address bar change `denki.co.uk` to `stb-gaming.github.io`
 
-![](images/portal/address-1.png")
+![](images/portal/address-1.png)
 
 ![](images/portal/address-2.png)
 
