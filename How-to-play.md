@@ -2,6 +2,7 @@
 
 # All Devices
 * [Portal](portal)
+> the pirtal works on most deviced
 # PC
 * [Windows,Mac,Linux](Windows,Mac,Linux)
 > Firefox has controller issues
