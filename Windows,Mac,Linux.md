@@ -1,7 +1,7 @@
 > any problems you have create a [New Issue](https://github.com/stb-gaming/.github/issues/new) or send a message on [discord](https://discord.gg/qSB8nYDfBt)
 
 # 1. Install Browser
-If you have internet explorer then this step is important,
+If you dont have internet explorer then this step is important,
 * [Firefox](https://www.mozilla.org/en-GB/firefox/), [LibreWolf](https://librewolf.net/) - [continue](#firefox)
 * [Brave](https://brave.com/) - [continue](#chrome-brave-vivaldi)
 * [Safari](https://www.apple.com/uk/safari/) - [continue](#safari)

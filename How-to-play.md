@@ -2,6 +2,7 @@
 
 # All Devices
 * [Portal](portal)
+> the portal works on most devices
 # PC
 * [Windows,Mac,Linux](Windows,Mac,Linux)
 > Firefox has controller issues
